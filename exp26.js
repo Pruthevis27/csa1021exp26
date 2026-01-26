@@ -1,1 +1,1 @@
-conslot.log("Print the statement")
+console.log("Print the statement")
